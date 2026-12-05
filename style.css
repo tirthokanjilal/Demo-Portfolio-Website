@@ -15,6 +15,18 @@
     color: #FFFFFF;
     cursor: pointer;
 }
+.btn:hover{
+    border: 1px solid #872BFF;
+    padding: 16px 32px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    background-color: #FFFFFF;
+    color: #000000;
+    cursor: pointer;
+
+
+}
 .container{
     width: 1140px;
     margin: 0 auto;
@@ -70,6 +82,16 @@
     font-weight: bold;
     background-color: #FFFFFF;
     color: #000000;
+    cursor: pointer;
+}
+.btn-1:hover{
+    border: 1px solid transparent;
+    padding: 16px 32px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    background-color: #872BFF;
+    color: #FFFFFF;
     cursor: pointer;
 }
 .hero-image img{
